@@ -1,0 +1,109 @@
+.aircraft-info {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    width: 350px;
+    max-height: 80vh;
+    overflow-y: auto;
+    z-index: 1000;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.aircraft-info-header {
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e9ecef;
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.aircraft-info-header h3 {
+    margin: 0;
+    color: #212529;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.close-button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #6c757d;
+    padding: 0 5px;
+    line-height: 1;
+}
+
+.close-button:hover {
+    color: #343a40;
+}
+
+.aircraft-info-content {
+    padding: 20px;
+}
+
+.info-row {
+    display: flex;
+    margin-bottom: 10px;
+    padding: 8px;
+    background: #f8f9fa;
+    border-radius: 4px;
+}
+
+.info-label {
+    flex: 0 0 120px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.info-value {
+    flex: 1;
+    color: #212529;
+    font-family: monospace;
+}
+
+.boolean-value {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.boolean-value.true {
+    background: #d4edda;
+    color: #155724;
+}
+
+.boolean-value.false {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.no-selection {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    color: #6c757d;
+    z-index: 1000;
+}
